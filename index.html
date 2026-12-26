@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alex Morgan | Frontend Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#home" class="logo">Nitesh</a>
+  <nav class="nav">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="menuBtn" onclick="toggleMenu()" aria-label="Menu">☰</button>
+</header>
+
+<aside id="drawer">
+  <button id="closeDrawer" onclick="toggleMenu()" aria-label="Close">✕</button>
+  <h3>Let's stay connected.</h3>
+  <div id="mobileLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></div>
+  <a href="https://github.com" target="_blank">GitHub ↗</a>
+  <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+  <a href="https://youtube.com" target="_blank">YouTube ↗</a>
+  <button class="btn dark" onclick="downloadCV()">Download CV</button>
+</aside>
+
+<section id="home" class="hero">
+  <div>
+    <span class="pill">🟢 Available for freelance projects</span>
+    <h1>Building digital <em>experiences</em> that matter.</h1>
+    <p>I'm Alex Morgan, a creative frontend developer focused on building clean, thoughtful and high-performing digital experiences.</p>
+    <a href="#projects" class="btn dark">Explore My Work →</a>
+    <button class="btn" onclick="downloadCV()">⬇ Download CV</button>
+    <p id="clock"></p>
+  </div>
+  <!-- Apni photo lagane ke liye: <img src="photo.jpg" alt="My photo"> -->
+  <div class="photo-wrap">
+  <!-- Apni photo: AM ki jagah <img src="photo.jpg" alt="My photo"> likho -->
+  <div class="photo"><img src="me.jpeg" alt=""></div>
+  <div class="badge"><b>&lt;/&gt;</b><div><strong>Frontend Developer</strong><br>JavaScript • React • UI</div></div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="years"><b>04</b><span>Years of<br>building<br>digital<br>products</span></div>
+  <div>
+  <h2>Developer by profession,<br>problem solver by nature.</h2>
+  <p>I enjoy turning complex problems into simple, beautiful and intuitive digital experiences.</p>
+  <p id="more" class="hidden">From landing pages to interactive web applications, I focus on creating experiences that look great and work even better.</p>
+  <button id="readMore" onclick="readMore()" class="btn dark">Read More ↓</button>
+  </div>
+</section>
+
+<div class="stats">
+  <div><b id="count1">0</b><b>+</b><p>Projects Completed</p></div>
+  <div><b id="count2">0</b><b>+</b><p>Happy Clients</p></div>
+  <div><b id="count3">0</b><b>+</b><p>Years Experience</p></div>
+</div>
+
+<section id="skills">
+  <small class="label">Expertise</small>
+  <h2>Tools I use to bring ideas to life.</h2>
+  <div class="skills">
+    <div>HTML &amp; CSS <small>95%</small><div class="bar"><i style="width:95%"></i></div></div><div>JavaScript <small>90%</small><div class="bar"><i style="width:90%"></i></div></div>
+    <div>React <small>86%</small><div class="bar"><i style="width:86%"></i></div></div><div>UI / UX <small>82%</small><div class="bar"><i style="width:82%"></i></div></div>
+    <div>Git &amp; GitHub <small>88%</small><div class="bar"><i style="width:88%"></i></div></div><div>Responsive Design <small>92%</small><div class="bar"><i style="width:92%"></i></div></div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <small class="label">Journey</small>
+  <h2>Experience &amp; education.</h2>
+  <div class="tabs">
+    <div class="tab-buttons">
+      <button id="eduBtn" onclick="showTab('edu')">🎓 Education</button>
+      <button id="expBtn" onclick="showTab('exp')" class="active">💼 Experience</button>
+      <button id="srvBtn" onclick="showTab('srv')">✨ Services</button>
+    </div>
+    <div>
+      <div id="edu" class="panel"><h3>Computer Science</h3><small>2023 – 2026</small><p>Studied programming, web development and databases.</p></div>
+      <div id="exp" class="panel active"><h3>Frontend Developer</h3><small>2026 – Present</small><p>Building modern websites and web applications with JavaScript and React.</p></div>
+      <div id="srv" class="panel"><h3>What I offer</h3><p>Website design, responsive development and UI improvements.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <small class="label">Selected work</small>
+  <h2>Projects I'm proud of.</h2>
+  <p>A few examples of websites and digital products I've worked on.</p>
+  <div class="project">
+    <div class="thumb">🛍️</div>
+    <div>
+      <small>E-commerce</small>
+      <h3>Modern Shopping Experience</h3>
+      <p>A clean e-commerce interface designed for a modern fashion brand.</p>
+      <p><span class="pill">JavaScript</span> <span class="pill">UI/UX</span> <span class="pill">Frontend</span></p>
+      <button id="openModal" onclick="openModal()" class="btn dark">View Project</button>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="alt center">
+  <small class="label">Client stories</small>
+  <h2>Words from people I've worked with.</h2>
+  <blockquote><span class="mark">❝</span><p id="quote"></p><b id="author"></b><br><small id="role"></small></blockquote>
+  <button id="prev" onclick="prevSlide()" class="btn">←</button> <button id="next" onclick="nextSlide()" class="btn">→</button>
+</section>
+
+<section id="faq">
+  <small class="label">FAQ</small>
+  <h2>Questions, answered.</h2>
+  <div class="faq"><button onclick="toggleFaq(this)">How long does a website take?</button><p>Usually 1 to 4 weeks, depending on the size.</p></div>
+  <div class="faq"><button onclick="toggleFaq(this)">Do you build responsive websites?</button><p>Yes, every site works on mobile, tablet and desktop.</p></div>
+  <div class="faq"><button onclick="toggleFaq(this)">Can you work with existing websites?</button><p>Yes, I can redesign or improve them.</p></div>
+  <div class="faq"><button onclick="toggleFaq(this)">Do you work with JavaScript?</button><p>Yes, it is one of my main skills.</p></div>
+</section>
+
+<section id="contact" class="dark-bg">
+  <div>
+    <small class="label">Let's talk</small>
+    <h2>Have a project in mind? Let's build it.</h2>
+    <p>Tell me a little about your project and I'll get back to you.</p>
+    <div class="info"><i>✉</i><p>Email<br><b>Nitesh80n@example.com</b></p></div>
+    <div class="info"><i>📍</i><p>Location<br><b>Sikar, India</b></p></div>
+    <div class="info"><i>📞</i><p>Phone<br><b>+91 8739903806</b></p></div>
+  </div>
+  <form id="form" onsubmit="validateForm(event)" novalidate>
+    <label>Your Name<input id="name" placeholder="Eter your name"></label><span class="error" id="nameError"></span>
+    <label>Email Address<input id="email" type="email" placeholder="Eter your email"></label><span class="error" id="emailError"></span>
+    <label>Message<textarea id="message" rows="4" placeholder="Tell me about your project..."></textarea></label><span class="error" id="messageError"></span>
+    <button class="btn dark">Send Message</button>
+    <p id="success" role="status"></p>
+  </form>
+</section>
+
+<footer>© <span id="year"></span> Alex Morgan. All rights reserved.</footer>
+
+<a class="float wa" href="https://wa.me/8739903806" target="_blank">Chat</a>
+<a class="float top" href="#home">↑</a>
+
+<div id="modal" onclick="overlayClick(event)">
+  <div class="box">
+    <button id="closeModal" onclick="closeModal()" aria-label="Close">✕</button>
+    <h3>Modern Shopping Experience</h3>
+    <p>Features: product listing, cart, filters and a responsive layout. Built with HTML, CSS and JavaScript.</p>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
