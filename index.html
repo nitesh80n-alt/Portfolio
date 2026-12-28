@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alex Morgan | Frontend Developer</title>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -35,21 +36,19 @@
     <button class="btn" onclick="downloadCV()">⬇ Download CV</button>
     <p id="clock"></p>
   </div>
-  <!-- Apni photo lagane ke liye: <img src="photo.jpg" alt="My photo"> -->
   <div class="photo-wrap">
-  <!-- Apni photo: AM ki jagah <img src="photo.jpg" alt="My photo"> likho -->
-  <div class="photo"><img src="me.jpeg" alt=""></div>
-  <div class="badge"><b>&lt;/&gt;</b><div><strong>Frontend Developer</strong><br>JavaScript • React • UI</div></div>
+    <div class="photo"><img src="nitesh.jpeg" alt="My photo"></div>
+    <div class="badge"><b>&lt;/&gt;</b><div><strong>Frontend Developer</strong><br>JavaScript • React • UI</div></div>
   </div>
 </section>
 
 <section id="about" class="alt">
-  <div class="years"><b>04</b><span>Years of<br>building<br>digital<br>products</span></div>
+  <div class="about-photo"><img src="me.jpeg" alt="Nitesh"><div class="years"><b>01</b><span>Years of<br>building<br>digital<br>products</span></div></div>
   <div>
-  <h2>Developer by profession,<br>problem solver by nature.</h2>
-  <p>I enjoy turning complex problems into simple, beautiful and intuitive digital experiences.</p>
-  <p id="more" class="hidden">From landing pages to interactive web applications, I focus on creating experiences that look great and work even better.</p>
-  <button id="readMore" onclick="readMore()" class="btn dark">Read More ↓</button>
+    <h2>Developer by profession,<br>problem solver by nature.</h2>
+    <p>I enjoy turning complex problems into simple, beautiful and intuitive digital experiences.</p>
+    <p id="more" class="hidden">From landing pages to interactive web applications, I focus on creating experiences that look great and work even better.</p>
+    <button id="readMore" onclick="readMore()" class="btn dark">Read More ↓</button>
   </div>
 </section>
 
@@ -63,9 +62,12 @@
   <small class="label">Expertise</small>
   <h2>Tools I use to bring ideas to life.</h2>
   <div class="skills">
-    <div>HTML &amp; CSS <small>95%</small><div class="bar"><i style="width:95%"></i></div></div><div>JavaScript <small>90%</small><div class="bar"><i style="width:90%"></i></div></div>
-    <div>React <small>86%</small><div class="bar"><i style="width:86%"></i></div></div><div>UI / UX <small>82%</small><div class="bar"><i style="width:82%"></i></div></div>
-    <div>Git &amp; GitHub <small>88%</small><div class="bar"><i style="width:88%"></i></div></div><div>Responsive Design <small>92%</small><div class="bar"><i style="width:92%"></i></div></div>
+    <div>HTML &amp; CSS <small>95%</small><div class="bar"><i style="width:95%"></i></div></div>
+    <div>JavaScript <small>90%</small><div class="bar"><i style="width:90%"></i></div></div>
+    <div>React <small>86%</small><div class="bar"><i style="width:86%"></i></div></div>
+    <div>UI / UX <small>82%</small><div class="bar"><i style="width:82%"></i></div></div>
+    <div>Git &amp; GitHub <small>88%</small><div class="bar"><i style="width:88%"></i></div></div>
+    <div>Responsive Design <small>92%</small><div class="bar"><i style="width:92%"></i></div></div>
   </div>
 </section>
 
@@ -79,9 +81,9 @@
       <button id="srvBtn" onclick="showTab('srv')">✨ Services</button>
     </div>
     <div>
-      <div id="edu" class="panel"><h3>Computer Science</h3><small>2023 – 2026</small><p>Studied programming, web development and databases.</p></div>
-      <div id="exp" class="panel active"><h3>Frontend Developer</h3><small>2026 – Present</small><p>Building modern websites and web applications with JavaScript and React.</p></div>
-      <div id="srv" class="panel"><h3>What I offer</h3><p>Website design, responsive development and UI improvements.</p></div>
+      <div id="edu" class="panel"><h3>Bachelor of Computer Applications (BCA)</h3><small>Completed in 2026</small><p>Studied programming, web development, databases and computer fundamentals.</p></div>
+      <div id="exp" class="panel active"><h3>MERN Stack Learner</h3><small>2026 – Present</small><p>Currently learning full stack development with MongoDB, Express.js, React and Node.js.</p><p><b>Frontend:</b> HTML, CSS, Tailwind CSS, JavaScript and UI/UX.</p><p><b>Backend (learning):</b> Node.js, Express.js and MongoDB.</p></div>
+      <div id="srv" class="panel"><h3>What I offer</h3><p>✔ Responsive websites that work on mobile, tablet and desktop.</p><p>✔ Portfolio and small business websites, such as cafe or real estate sites.</p><p>✔ UI/UX design and redesign of existing websites.</p><p>✔ Interactive features with JavaScript: sliders, forms and popups.</p></div>
     </div>
   </div>
 </section>
@@ -93,10 +95,10 @@
   <div class="project">
     <div class="thumb">🛍️</div>
     <div>
-      <small>E-commerce</small>
-      <h3>Modern Shopping Experience</h3>
-      <p>A clean e-commerce interface designed for a modern fashion brand.</p>
-      <p><span class="pill">JavaScript</span> <span class="pill">UI/UX</span> <span class="pill">Frontend</span></p>
+      <small>Cafe</small>
+      <h3>Sip &amp; Smile Cafe</h3>
+      <p>Cafe website with a warm design and table booking button.</p>
+      <p><span class="pill">Cafe</span> <span class="pill">UI/UX</span> <span class="pill">Frontend</span></p>
       <button id="openModal" onclick="openModal()" class="btn dark">View Project</button>
     </div>
   </div>
@@ -128,24 +130,32 @@
     <div class="info"><i>📞</i><p>Phone<br><b>+91 8739903806</b></p></div>
   </div>
   <form id="form" onsubmit="validateForm(event)" novalidate>
-    <label>Your Name<input id="name" placeholder="Eter your name"></label><span class="error" id="nameError"></span>
-    <label>Email Address<input id="email" type="email" placeholder="Eter your email"></label><span class="error" id="emailError"></span>
+    <label>Your Name<input id="name" placeholder="Enter your name"></label><span class="error" id="nameError"></span>
+    <label>Email Address<input id="email" type="email" placeholder="Enter your email"></label><span class="error" id="emailError"></span>
     <label>Message<textarea id="message" rows="4" placeholder="Tell me about your project..."></textarea></label><span class="error" id="messageError"></span>
     <button class="btn dark">Send Message</button>
     <p id="success" role="status"></p>
   </form>
 </section>
 
-<footer>© <span id="year"></span> Alex Morgan. All rights reserved.</footer>
+<footer>
+  <div class="foot-top">
+    <div><h3 class="foot-logo">Nitesh</h3><p>Clean, fast and thoughtful websites.</p></div>
+    <nav class="foot-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <div class="foot-links"><a href="https://github.com" target="_blank">GitHub</a><a href="https://linkedin.com" target="_blank">LinkedIn</a><a href="https://youtube.com" target="_blank">YouTube</a></div>
+  </div>
+  <div class="foot-bottom">© <span id="year"></span> Alex Morgan. All rights reserved.</div>
+</footer>
 
-<a class="float wa" href="https://wa.me/8739903806" target="_blank">Chat</a>
+<a class="float wa" href="https://wa.me/918739903806" target="_blank">Chat</a>
 <a class="float top" href="#home">↑</a>
 
 <div id="modal" onclick="overlayClick(event)">
   <div class="box">
     <button id="closeModal" onclick="closeModal()" aria-label="Close">✕</button>
-    <h3>Modern Shopping Experience</h3>
-    <p>Features: product listing, cart, filters and a responsive layout. Built with HTML, CSS and JavaScript.</p>
+    <h3>Sip &amp; Smile Cafe</h3>
+    <p>Home, services, about us, blog and contact sections with a Book Now button.</p>
+    <a id="projectLink" class="btn dark" href="#" target="_blank">Open Project ↗</a>
   </div>
 </div>
 <script src="app.js"></script>
